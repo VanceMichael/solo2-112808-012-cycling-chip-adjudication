@@ -1,0 +1,20 @@
+[
+  {
+    "id": "A17",
+    "team": "PINE",
+    "course": "LONG",
+    "wave": "A"
+  },
+  {
+    "id": "A18",
+    "team": "PINE",
+    "course": "LONG",
+    "wave": "A"
+  },
+  {
+    "id": "A19",
+    "team": "ASH",
+    "course": "SHORT",
+    "wave": "B"
+  }
+]

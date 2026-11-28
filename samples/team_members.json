@@ -1,0 +1,14 @@
+[
+  {
+    "id": "G1",
+    "team": "PINE",
+    "rider": "A17",
+    "required": true
+  },
+  {
+    "id": "G2",
+    "team": "PINE",
+    "rider": "A18",
+    "required": true
+  }
+]

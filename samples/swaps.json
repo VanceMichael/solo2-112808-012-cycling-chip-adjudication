@@ -1,0 +1,10 @@
+[
+  {
+    "id": "V1",
+    "station": "Ridge",
+    "rider": "A17",
+    "old_chip": "C88",
+    "new_chip": "C91",
+    "effective_at": "2026-12-07T09:59:59Z"
+  }
+]

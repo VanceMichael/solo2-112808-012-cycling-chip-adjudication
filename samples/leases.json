@@ -1,0 +1,23 @@
+[
+  {
+    "id": "L1",
+    "chip": "C88",
+    "rider": "A17",
+    "from": "2026-12-07T07:45:00Z",
+    "returned_at": null
+  },
+  {
+    "id": "L2",
+    "chip": "C91",
+    "rider": "A17",
+    "from": "2026-12-07T09:59:59Z",
+    "returned_at": null
+  },
+  {
+    "id": "L3",
+    "chip": "C92",
+    "rider": "A18",
+    "from": "2026-12-07T07:45:00Z",
+    "returned_at": null
+  }
+]

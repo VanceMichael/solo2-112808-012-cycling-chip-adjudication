@@ -1,0 +1,14 @@
+[
+  {
+    "id": "X1",
+    "ref": "A17",
+    "kind": "issued",
+    "published_at": "2026-12-07T14:05:00Z"
+  },
+  {
+    "id": "X2",
+    "ref": "PINE",
+    "kind": "issued",
+    "published_at": "2026-12-07T14:10:00Z"
+  }
+]

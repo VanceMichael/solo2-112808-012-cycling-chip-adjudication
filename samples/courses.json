@@ -1,0 +1,12 @@
+[
+  {
+    "id": "LONG",
+    "checkpoint_order": "Start,Ridge,Weir,Finish",
+    "team_rule": "long_only"
+  },
+  {
+    "id": "SHORT",
+    "checkpoint_order": "Start,Weir,Finish",
+    "team_rule": "individual"
+  }
+]
