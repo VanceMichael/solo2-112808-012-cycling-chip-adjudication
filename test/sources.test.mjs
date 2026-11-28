@@ -114,6 +114,27 @@ const references = [
     "",
     "riders",
     "id"
+  ],
+  [
+    "course_changes",
+    "rider",
+    "",
+    "riders",
+    "id"
+  ],
+  [
+    "course_changes",
+    "old_course",
+    "",
+    "courses",
+    "id"
+  ],
+  [
+    "course_changes",
+    "new_course",
+    "",
+    "courses",
+    "id"
   ]
 ];
 
@@ -131,6 +152,12 @@ test('来源中用于关联的记录编号可定位', () => {
   }
 });
 
-test('原始材料保留相关记录的关联或时点', () => {
+test('原始资料可按业务编号和时点交叉核对', () => {
   assert.ok(Date.parse(samples.reads.find((row) => row.id === 'S1').received_at) > Date.parse(samples.reads.find((row) => row.id === 'S4').received_at));
+  const routes = new Map(samples.courses.map(({ id, checkpoint_order }) => [id, checkpoint_order.split(',')]));
+  const detectors = new Map(samples.decoder_batches.map(({ id, station }) => [id, station]));
+  assert.deepEqual(new Set(samples.reads.filter(({ chip }) => chip === 'C92').map(({ decoder }) => detectors.get(decoder))), new Set(routes.get('LONG')));
+  const [change] = samples.course_changes;
+  assert.notEqual(routes.get(change.old_course).length, routes.get(change.new_course).length);
+  assert.ok(change.received_at > samples.release_codes.find(({ ref }) => ref === 'PINE').published_at);
 });

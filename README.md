@@ -28,3 +28,6 @@ courses 的 checkpoint_order 用逗号列出必经站，team_rule 给出可用�
 - `team_members` 包含 `id`、`team`、`rider`、`required`。
 - `witness_notes` 包含 `id`、`station`、`rider`、`note_at`、`adjudicator`。
 - `release_codes` 包含 `id`、`ref`、`kind`、`published_at`。
+
+`course_changes` origin_station 是接到声明的补给站，effective_at 是办理时刻，received_at 是终点收到时间。裁判认定用章程版本以外的路线时由赛事总台另行确认。
+- `course_changes` 包含 `id`、`rider`、`origin_station`、`old_course`、`new_course`、`effective_at`、`received_at`。

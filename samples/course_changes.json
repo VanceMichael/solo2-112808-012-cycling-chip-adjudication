@@ -1,0 +1,11 @@
+[
+  {
+    "id": "RC1",
+    "rider": "A17",
+    "origin_station": "Ridge",
+    "old_course": "LONG",
+    "new_course": "SHORT",
+    "effective_at": "2026-12-07T10:01:00Z",
+    "received_at": "2026-12-07T14:31:00Z"
+  }
+]

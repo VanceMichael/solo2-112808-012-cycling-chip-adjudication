@@ -5,5 +5,12 @@
     "rider": "A17",
     "note_at": "2026-12-07T09:59:58Z",
     "adjudicator": null
+  },
+  {
+    "id": "V3",
+    "station": "Ridge",
+    "rider": "A17",
+    "note_at": "2026-12-07T09:58:00Z",
+    "adjudicator": "Judge4"
   }
 ]

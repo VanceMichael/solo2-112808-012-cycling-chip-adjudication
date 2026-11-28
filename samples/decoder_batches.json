@@ -19,5 +19,12 @@
     "correction_ms": 0,
     "uncertainty_ms": 100,
     "cutoff": "2026-12-07T14:00:00Z"
+  },
+  {
+    "id": "D0",
+    "station": "Start",
+    "correction_ms": 0,
+    "uncertainty_ms": 50,
+    "cutoff": "2026-12-07T08:20:00Z"
   }
 ]
